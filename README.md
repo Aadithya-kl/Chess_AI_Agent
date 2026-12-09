@@ -12,6 +12,7 @@ The agent is not trusted to calculate chess. Every claim has to come from the en
 It also remembers the player across games.
 
 - **Live:** https://chessagent-9m4y.vercel.app
+- **Project report:** [docs/PROJECT_REPORT.pdf](docs/PROJECT_REPORT.pdf)
 - **Documentation:** [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md) ([PDF](docs/PROJECT_DOCUMENTATION.pdf)): architecture, agent workflow, tools, models, memory, evaluation, limitations
 - **Video script:** [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md)
 
