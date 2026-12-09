@@ -7,7 +7,7 @@
 | Student | K. L. Aadithya, PRN 230200017 |
 | Type | Solo project |
 | Live | https://chessagent-9m4y.vercel.app |
-| Code | https://github.com/Aadithya-kl/chess_agent |
+| Code | https://github.com/Aadithya-kl/Chess_AI_Agent |
 
 ## 1. Problem statement
 
