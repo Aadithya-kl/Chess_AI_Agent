@@ -4,7 +4,7 @@ Chess Coach Agent: an agentic AI chess coach grounded in Stockfish. K. L. Aadith
 
 **Before recording**
 
-- **Browser:** a desktop browser at full width, sound on, with https://chessagent-9m4y.vercel.app open in a fresh private window (no saved memory or debrief).
+- **Browser:** a desktop browser at full width, sound on, with https://chessaiagent.vercel.app open in a fresh private window (no saved memory or debrief).
 - **Your game:** have a `.pgn` file of one of your own games ready, with at least one clear mistake. The sample game that opens with the page (the Petrov trap, where you are Black and blunder with 4... Nf6) works for every scene, and the moves below use it.
 - **Other tabs:**
   - the GitHub repository, https://github.com/Aadithya-kl/Chess_AI_Agent;
@@ -90,6 +90,6 @@ Press pause, step with the arrow keys, then press play again.
 
 ## 11. Close (5:35 to 5:50)
 
-**Screen:** the live site (https://chessagent-9m4y.vercel.app), then the repository (https://github.com/Aadithya-kl/Chess_AI_Agent) with its README.
+**Screen:** the live site (https://chessaiagent.vercel.app), then the repository (https://github.com/Aadithya-kl/Chess_AI_Agent) with its README.
 
 **Say:** "Chess Coach Agent is live, with no account needed. Upload a game, find your better moves, ask, or play the coach. The code, the evaluation and the documentation are in the repository. Thank you."

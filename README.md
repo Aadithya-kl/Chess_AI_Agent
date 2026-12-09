@@ -11,14 +11,14 @@ The agent is not trusted to calculate chess. Every claim has to come from the en
 
 It also remembers the player across games.
 
-- **Live:** https://chessagent-9m4y.vercel.app
+- **Live:** https://chessaiagent.vercel.app
 - **Project report:** [docs/PROJECT_REPORT.pdf](docs/PROJECT_REPORT.pdf)
 - **Documentation:** [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md) ([PDF](docs/PROJECT_DOCUMENTATION.pdf)): architecture, agent workflow, tools, models, memory, evaluation, limitations
 - **Video script:** [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md)
 
 ## Try it in two minutes
 
-1. **Open a game.** Open https://chessagent-9m4y.vercel.app. A sample game is already on the board. To use your own, press **Game** to upload a `.pgn` file, paste a PGN or pick a sample, or simply drop a `.pgn` file anywhere on the page. Your colour is guessed from the White and Black names, and you can change it under the board.
+1. **Open a game.** Open https://chessaiagent.vercel.app. A sample game is already on the board. To use your own, press **Game** to upload a `.pgn` file, paste a PGN or pick a sample, or simply drop a `.pgn` file anywhere on the page. Your colour is guessed from the White and Black names, and you can change it under the board.
 2. **Watch the walkthrough.** Stockfish reviews the game in your browser, then the coach, **Vega**, walks through it move by move:
    - each move's grade and the evaluation, with one or two sentences about it;
    - a grade mark on the board, and an arrow for the engine's better move;

@@ -6,7 +6,7 @@
 | Instructor | Kartavya Sathish Sonar |
 | Student | K. L. Aadithya, PRN 230200017 |
 | Type | Solo project |
-| Live | https://chessagent-9m4y.vercel.app |
+| Live | https://chessaiagent.vercel.app |
 | Code | https://github.com/Aadithya-kl/Chess_AI_Agent |
 
 ## 1. Problem statement
@@ -291,7 +291,7 @@ Themes covered: hung piece, missed and allowed fork, missed and allowed mate, ba
   - `pnpm test` runs the unit tests (125), and `pnpm build` checks the production build.
 - **Using it:** open the site: a sample game is already on the board, reviewed and walked through by itself. Open your own game from the **Game** menu or by dropping a `.pgn` file on the page. **Explain this move**, or **Ask** in the top bar, opens the chat panel for questions about the position on the board. **Play** starts a game against Vega.
 
-**Live check (9 December 2026, signed out, https://chessagent-9m4y.vercel.app).** Everything below worked, with no errors in the browser:
+**Live check (9 December 2026, signed out, https://chessaiagent.vercel.app).** Everything below worked, with no errors in the browser:
 - the coach reported switched on;
 - a `.pgn` upload, with Black guessed because Black was "Guest";
 - the review and walkthrough started by themselves in about 4 s, and autoplay moved on;
