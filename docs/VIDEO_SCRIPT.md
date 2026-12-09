@@ -7,9 +7,9 @@ Chess Coach Agent: an agentic AI chess coach grounded in Stockfish. K. L. Aadith
 - **Browser:** a desktop browser at full width, sound on, with https://chessagent-9m4y.vercel.app open in a fresh private window (no saved memory or debrief).
 - **Your game:** have a `.pgn` file of one of your own games ready, with at least one clear mistake. The sample game that opens with the page (the Petrov trap, where you are Black and blunder with 4... Nf6) works for every scene, and the moves below use it.
 - **Other tabs:**
-  - the GitHub repository;
-  - `docs/PROJECT_DOCUMENTATION.md` on GitHub (it shows the architecture diagram);
-  - `lib/coach/tools.ts` on GitHub.
+  - the GitHub repository, https://github.com/Aadithya-kl/Chess_AI_Agent;
+  - `docs/PROJECT_DOCUMENTATION.md` in that repository (GitHub draws its architecture diagram);
+  - `lib/coach/tools.ts` in that repository.
 - **Practice once:** the first model request of the day can be slower.
 
 Timings are a guide.
@@ -30,7 +30,7 @@ Timings are a guide.
 
 ## 3. Open a game (0:55 to 1:15)
 
-**Screen:** drag your `.pgn` file onto the page (or **Game** → Upload a .pgn file). Point at the note that says which side you played, and the colour menu under the board. Press the full-screen button in the top bar.
+**Screen:** drag your `.pgn` file onto the page (or **Game** → Upload a .pgn file). Point at the note that says which side you played, and the colour menu under the board. Press the full-screen button at the top right of the board (it is also in the top bar), then press it again to come back.
 
 **Say:** "I drop the PGN of a game I played. The app guesses my side from the names in the file, and I can change it. Full screen makes the board as big as the screen. There's nothing else to click: the review starts by itself."
 
@@ -90,6 +90,6 @@ Press pause, step with the arrow keys, then press play again.
 
 ## 11. Close (5:35 to 5:50)
 
-**Screen:** the live site, then the GitHub repository.
+**Screen:** the live site (https://chessagent-9m4y.vercel.app), then the repository (https://github.com/Aadithya-kl/Chess_AI_Agent) with its README.
 
 **Say:** "Chess Coach Agent is live, with no account needed. Upload a game, find your better moves, ask, or play the coach. The code, the evaluation and the documentation are in the repository. Thank you."
